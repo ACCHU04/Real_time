@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">BLR Flight Operations — Real-Time Streaming &amp; Analytics</title>
+  <desc id="desc">A three-dimensional style project title banner for the BLR flight streaming and analytics dashboard.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061427"/>
+      <stop offset="55%" stop-color="#0b2545"/>
+      <stop offset="100%" stop-color="#04101f"/>
+    </linearGradient>
+
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fbff"/>
+      <stop offset="42%" stop-color="#8ed8ff"/>
+      <stop offset="100%" stop-color="#2b8fd6"/>
+    </linearGradient>
+
+    <linearGradient id="sub" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#000814" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="260" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="20" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="19" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M0 214 L1200 150 L1200 260 L0 260 Z" fill="#020817" fill-opacity="0.22"/>
+
+  <g font-family="Barlow, 'Arial Narrow', 'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="57" font-size="17" font-weight="600" letter-spacing="5" fill="#7dd3fc">
+      KEMPEGOWDA INTERNATIONAL AIRPORT · BENGALURU (BLR / VOBL)
+    </text>
+
+    <g filter="url(#shadow)">
+      <text x="608" y="153" font-size="72" font-weight="700" letter-spacing="1"
+            fill="#03101f" stroke="#03101f" stroke-width="9" paint-order="stroke">
+        BLR Flight Operations
+      </text>
+      <text x="604" y="150" font-size="72" font-weight="700" letter-spacing="1"
+            fill="#062746" stroke="#062746" stroke-width="5" paint-order="stroke">
+        BLR Flight Operations
+      </text>
+      <text x="600" y="147" font-size="72" font-weight="700" letter-spacing="1"
+            fill="url(#face)" stroke="#0b3a63" stroke-width="1.5" paint-order="fill stroke">
+        BLR Flight Operations
+      </text>
+    </g>
+
+    <text x="602" y="202" font-size="30" font-weight="500" letter-spacing="2" fill="#041224" opacity="0.85">
+      Real-Time Streaming &amp; Analytics
+    </text>
+    <text x="600" y="199" font-size="30" font-weight="500" letter-spacing="2" fill="url(#sub)">
+      Real-Time Streaming &amp; Analytics
+    </text>
+  </g>
+
+  <rect x="420" y="228" width="360" height="4" rx="2" fill="url(#accent)"/>
+</svg>

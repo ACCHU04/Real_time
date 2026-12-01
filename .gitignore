@@ -6,3 +6,4 @@ venv/
 .vscode/
 .idea/
 flink_jars/
+.env

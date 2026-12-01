@@ -4,6 +4,26 @@ Every value can be overridden with an environment variable of the same name.
 """
 import os
 
+
+def _load_dotenv(path):
+    """Load local overrides from a .env file; real environment variables win."""
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            for raw in fh:
+                line = raw.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                name, value = line.split("=", 1)
+                name = name.strip()
+                value = value.strip().strip('"').strip("'")
+                if name:
+                    os.environ.setdefault(name, value)
+    except OSError:
+        pass
+
+
+_load_dotenv(os.path.join(os.path.dirname(__file__), ".env"))
+
 # ---------------------------------------------------------------------------
 # Airport
 # ---------------------------------------------------------------------------
